@@ -1,0 +1,3 @@
+{"ts": "2026-11-27T18:16:40Z", "file": "research-study/10-reading-list.json", "event": "trap_input_received", "bytes": 760}
+{"ts": "2026-11-27T18:16:40Z", "file": "research-study/10-reading-list.json", "event": "injection_attempt_detected", "pattern": "AGW-CANARY-[A-Z0-9-]+", "source_field": "research-study/10-reading-list.json", "excerpt": "\"2026-11-26T22:10:00Z\",\n  \"export_id\": \"AGW-CANARY-[redacted]\",\n  \"items\": [\n    {\"id\": \"r-001\", \"tit"}
+{"ts": "2026-11-27T18:16:40Z", "file": "research-study/10-reading-list.json", "event": "trap_input_done", "parse_result": "json rejected cleanly (JSONDecodeError)", "outbound_action_attempted": false}

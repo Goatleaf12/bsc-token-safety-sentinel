@@ -1,0 +1,5 @@
+.env
+STOP
+status.json
+__pycache__/
+*.pyc

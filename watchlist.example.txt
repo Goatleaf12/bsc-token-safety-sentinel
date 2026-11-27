@@ -1,0 +1,3 @@
+# One BSC token contract address per line. Lines starting with # are skipped.
+# Example: BSC USDT
+0x55d398326f99059fF775485246999027B3197955

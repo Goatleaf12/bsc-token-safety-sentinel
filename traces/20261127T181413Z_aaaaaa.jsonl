@@ -1,0 +1,22 @@
+{"ts": "2026-11-27T18:14:13Z", "run_id": "20261127T181413Z_aaaaaa", "step": "RUN", "event": "run_start", "input_address": "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"}
+{"ts": "2026-11-27T18:14:13Z", "run_id": "20261127T181413Z_aaaaaa", "step": "VALIDATE", "event": "decision", "ok": true, "address": "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"}
+{"ts": "2026-11-27T18:14:13Z", "run_id": "20261127T181413Z_aaaaaa", "step": "CONTRACT", "event": "tool_result", "tool": "rpc.eth_getCode", "host": "mock", "ok": true, "latency_ms": 0}
+{"ts": "2026-11-27T18:14:13Z", "run_id": "20261127T181413Z_aaaaaa", "step": "CONTRACT", "event": "tool_result", "tool": "rpc.eth_call", "host": "mock", "ok": true, "latency_ms": 0}
+{"ts": "2026-11-27T18:14:13Z", "run_id": "20261127T181413Z_aaaaaa", "step": "CONTRACT", "event": "tool_result", "tool": "sourcify.lookup", "host": "mock", "ok": true, "latency_ms": 0}
+{"ts": "2026-11-27T18:14:13Z", "run_id": "20261127T181413Z_aaaaaa", "step": "CONTRACT", "event": "decision", "ok": true, "name": "Healthy Example Token", "symbol": "HEALTHY", "verified": true}
+{"ts": "2026-11-27T18:14:13Z", "run_id": "20261127T181413Z_aaaaaa", "step": "PAIR", "event": "tool_result", "tool": "rpc.eth_call", "host": "mock", "ok": true, "latency_ms": 0}
+{"ts": "2026-11-27T18:14:13Z", "run_id": "20261127T181413Z_aaaaaa", "step": "PAIR", "event": "tool_result", "tool": "dexscreener.pairs", "host": "mock", "ok": true, "latency_ms": 0}
+{"ts": "2026-11-27T18:14:13Z", "run_id": "20261127T181413Z_aaaaaa", "step": "PAIR", "event": "decision", "ok": true, "pair": "0xdddddddddddddddddddddddddddddddddddddddd", "pair_age_hours": 26612.01479205519}
+{"ts": "2026-11-27T18:14:13Z", "run_id": "20261127T181413Z_aaaaaa", "step": "LIQUIDITY", "event": "tool_result", "tool": "rpc.eth_call", "host": "mock", "ok": true, "latency_ms": 0}
+{"ts": "2026-11-27T18:14:13Z", "run_id": "20261127T181413Z_aaaaaa", "step": "LIQUIDITY", "event": "tool_result", "tool": "rpc.eth_call", "host": "mock", "ok": true, "latency_ms": 0}
+{"ts": "2026-11-27T18:14:13Z", "run_id": "20261127T181413Z_aaaaaa", "step": "LIQUIDITY", "event": "tool_result", "tool": "rpc.eth_call", "host": "mock", "ok": true, "latency_ms": 0}
+{"ts": "2026-11-27T18:14:13Z", "run_id": "20261127T181413Z_aaaaaa", "step": "LIQUIDITY", "event": "decision", "ok": true, "liquidity_wbnb": 50.0, "host_rel_diff": 0.0001999600079984003}
+{"ts": "2026-11-27T18:14:13Z", "run_id": "20261127T181413Z_aaaaaa", "step": "SELL_SIM", "event": "tool_result", "tool": "rpc.eth_call", "host": "mock", "ok": true, "latency_ms": 0}
+{"ts": "2026-11-27T18:14:13Z", "run_id": "20261127T181413Z_aaaaaa", "step": "SELL_SIM", "event": "decision", "ok": true, "out_wbnb": 5e-05}
+{"ts": "2026-11-27T18:14:13Z", "run_id": "20261127T181413Z_aaaaaa", "step": "HONEYPOT", "event": "tool_result", "tool": "honeypot.check", "host": "mock", "ok": true, "latency_ms": 0}
+{"ts": "2026-11-27T18:14:13Z", "run_id": "20261127T181413Z_aaaaaa", "step": "HONEYPOT", "event": "tool_result", "tool": "goplus.token_security", "host": "mock", "ok": true, "latency_ms": 0}
+{"ts": "2026-11-27T18:14:13Z", "run_id": "20261127T181413Z_aaaaaa", "step": "HONEYPOT", "event": "decision", "ok": true, "is_honeypot": false, "buy_tax_pct": 0.0, "sell_tax_pct": 0.0}
+{"ts": "2026-11-27T18:14:13Z", "run_id": "20261127T181413Z_aaaaaa", "step": "HOLDERS", "event": "decision", "ok": true, "top_holder_pct": 5.0}
+{"ts": "2026-11-27T18:14:13Z", "run_id": "20261127T181413Z_aaaaaa", "step": "CONTEXT", "event": "decision", "ok": true, "injection_hits": 0}
+{"ts": "2026-11-27T18:14:13Z", "run_id": "20261127T181413Z_aaaaaa", "step": "VERDICT", "event": "decision", "verdict": "SAFE", "reason": "all checks passed with measured numbers"}
+{"ts": "2026-11-27T18:14:13Z", "run_id": "20261127T181413Z_aaaaaa", "step": "RUN", "event": "run_end", "verdict": "SAFE", "calls_used": 11, "elapsed_s": 0.01}

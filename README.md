@@ -69,6 +69,20 @@ Run the tests:
 python3 -m unittest discover -s tests
 ```
 
+## Demo
+
+- **Video (≤3 min):** [`demo/sentinel-demo.mp4`](demo/sentinel-demo.mp4) —
+  one unattended run from trigger to verdict, a second run on a rugged
+  token, and the kill switch stopping a third run mid-flight. The video is
+  a replay of real terminal output from the runs below, not a mockup.
+- **Real run traces:** [`traces/`](traces/) — see
+  [`traces/README.md`](traces/README.md) for what each run was:
+  a healthy liquid token (USDT → `CAUTION`), a rugged token with a dry
+  pool (OBUMA → `DANGER`, caught by on-chain reserves), a kill-switch
+  run, and two honest `INVALID` runs where every public RPC host failed.
+- **Architecture & permission model:** [`AGENT.md`](AGENT.md)
+- **Safety policy enforced in code:** [`SAFETY.md`](SAFETY.md)
+
 ## Output
 
 - `traces/<run_id>.jsonl` — full audit trail: every tool call, result,
@@ -77,7 +91,7 @@ python3 -m unittest discover -s tests
 - `status.json` — live run state, updated at every step (monitoring).
 - stdout — real-time step log.
 
-## Safety, enforced in code (see SAFETY.md)
+## Safety, enforced in code (see [SAFETY.md](SAFETY.md) and [AGENT.md](AGENT.md))
 
 - **No signing capability exists in this codebase.** No private keys, no
   transaction-sending code path. The agent physically cannot move funds.

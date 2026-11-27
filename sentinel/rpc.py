@@ -61,6 +61,7 @@ class RpcClient:
         )
         last_err = ""
         for idx in order:
+            self.kill.check()  # re-check before every host attempt
             host = self.hosts[idx]
             started = time.monotonic()
             try:
